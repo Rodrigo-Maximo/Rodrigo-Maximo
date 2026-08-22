@@ -72,14 +72,17 @@ Também busco fortalecer minha base em **Lógica de Programação, Estrutura de 
 
 ## 📊 GitHub Stats
 
-<p align="left">
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Rodrigo-Maximo&show_icons=true&theme=dark&hide_border=true"
+    height="180"
+  />
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rodrigo-Maximo&show_icons=true&theme=tokyonight&count_private=true" />
-
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rodrigo-Maximo&layout=compact&theme=tokyonight" />
-
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rodrigo-Maximo&layout=compact&theme=dark&hide_border=true"
+    height="180"
+  />
 </p>
-
 ## 🚀 Philosophy
 
 > *"Acredito que entender os fundamentos é tão importante quanto saber utilizar uma tecnologia."*
