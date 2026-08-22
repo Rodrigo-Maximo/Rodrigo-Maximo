@@ -6,7 +6,7 @@
 
 Gosto de atuar em equipe, compartilhar conhecimento e aprender continuamente, sempre buscando evoluir através da **criação de projetos próprios**, **cursos online** e do desenvolvimento de **aplicações Web**.
 
-Atualmente, tenho foco em **Back-End, Front-End e Cybersegurança 🔐**.
+Atualmente, tenho foco em **Fullstack e Cybersegurança 🔐**.
 
 Também busco fortalecer minha base em **Lógica de Programação, Estrutura de Dados e Programação Orientada a Objetos**, aplicando esses conhecimentos em projetos práticos e buscando sempre novos desafios.
 
